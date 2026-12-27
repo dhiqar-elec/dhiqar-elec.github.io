@@ -162,7 +162,31 @@ img{max-width:100%}
 .row2{display:flex;gap:10px;align-items:center;padding:8px;border:1px solid var(--bd);border-radius:12px;margin-top:8px;background:var(--card)}.row2 .tn{width:64px;height:48px;border-radius:8px;background:#172C32 center/cover;flex:none}.rt{flex:1;min-width:0}.rt b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rt small{color:var(--mut)}.ra{display:flex;gap:4px}.ra .ib{display:grid;color:var(--txt);border-color:var(--bd);width:34px;height:34px}
 .pgn{display:flex;gap:6px;justify-content:center;margin-top:12px;flex-wrap:wrap}.pgn .ib{display:grid;color:var(--txt);border-color:var(--bd);width:34px;height:34px}.pgn .on{background:var(--gold);color:var(--dark)}
 .bodyta{min-height:55vh;line-height:1.9}.aq{flex:1;min-width:0;padding:10px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--txt);font:inherit}.perms{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:4px}.perms input{display:inline;width:auto}
-</style></head><body><template id="shell"><header>
+
+@media(max-width:700px){.tools{flex-wrap:nowrap;gap:5px}.tools .ib{width:auto;flex:0 1 38px;min-width:26px}.pg{padding-inline:16px}.hot{padding:6px 9px;font-size:.76rem}
+footer{padding:18px 0 14px}.fbar{grid-template-columns:1fr 1fr;gap:8px;align-items:stretch;padding-bottom:14px;margin-bottom:14px}
+.fbar>div,.fbar>div.loc{flex-direction:row;text-align:start;justify-content:flex-start;border:1px solid #ffffff1f;border-radius:12px;padding:8px 10px;margin:0;gap:8px;font-size:.78rem;line-height:1.55}
+.fbar>div.loc{justify-content:space-between}.fbar>div.loc>span{flex:1}.fbar .mapbox{height:84px}.fbar .ib{width:34px;height:34px}
+footer .grid{grid-template-columns:1fr 1fr;gap:0 16px}footer .grid>div:first-child,footer .grid>div:last-child{display:none}
+footer h3{font-size:.98rem;margin-bottom:4px}footer .grid li{margin:0;font-size:.82rem;line-height:1.45}footer .grid li a{display:block;padding:5px 0}.copy{margin-top:12px;padding-top:10px;font-size:.78rem}}
+.toast{position:fixed;inset-inline:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));margin:0 auto;max-width:460px;z-index:70;background:#172C32;color:#F6F4EE;border:1px solid #B99B65;border-radius:12px;padding:12px 16px;text-align:center;box-shadow:0 8px 24px #0005}.toast:empty{display:none}
+.bio{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:10px;border-color:var(--gold)}.bio>svg{width:34px;height:34px;color:var(--gold)}.bio>div{flex:1 1 calc(100% - 60px)}.bio .btn{margin:0}
+.biob{display:flex;flex-direction:column;align-items:center;gap:6px;width:100%;background:none;border:0;color:var(--txt);font:inherit;font-weight:700;cursor:pointer;padding:10px}.biob span{width:84px;height:84px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#1E6B4E,#2F9461);color:#fff}.biob svg{width:46px;height:46px}.biob:focus-visible span{outline:3px solid var(--gold);outline-offset:3px}
+.orr{display:flex;align-items:center;gap:10px;color:var(--mut);font-size:.85rem;margin:6px 0}.orr::before,.orr::after{content:"";flex:1;height:1px;background:var(--bd)}
+html.intro,html.intro body{background:#172C32;overflow:hidden}
+#intro{position:fixed;inset:0;z-index:100;background:radial-gradient(circle at 50% 42%,#24564C,#172C32 62%);color:#F6F4EE;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;overflow:hidden;transition:opacity .45s}
+#intro.out{opacity:0;pointer-events:none}
+#intro .il{width:116px;height:116px;border-radius:50%;background:#fff;padding:6px;overflow:hidden;margin-bottom:22px;box-shadow:0 0 0 2px #B99B65,0 0 60px #2F946199;opacity:0;animation:iLogo .7s 1.25s cubic-bezier(.2,1.3,.4,1) forwards}#intro .il img{width:100%;height:100%;object-fit:contain}
+#intro svg{width:min(100vw,520px);height:auto;fill:none;stroke-linejoin:round;stroke-linecap:round}
+#intro .zf{fill:#1E6B4E;opacity:0;animation:iFade .8s 1.2s forwards}#intro .st2{stroke:#B99B65;stroke-width:1.2;opacity:0;animation:iFade .8s 1.4s forwards}
+#intro .w{stroke:#B99B65;stroke-width:2.4;stroke-dasharray:1000;stroke-dashoffset:1000;animation:iDraw 1.35s .1s cubic-bezier(.5,.1,.4,1) forwards}
+#intro .pu{stroke:#fff;stroke-width:4;stroke-dasharray:26 1200;stroke-dashoffset:26;opacity:.95;animation:iPulse 1.35s .1s cubic-bezier(.5,.1,.4,1) forwards;filter:drop-shadow(0 0 6px #ffe2a8)}
+#intro b,#intro span,#intro em{display:block;opacity:0;animation:iUp .55s forwards}
+#intro b{font:400 1.35rem/1.5 "AM-ZAIN-ORIGINAL",Tajawal,sans-serif;animation-delay:1.6s}#intro span{font:400 1.05rem/1.6 "AM-ZAIN-ORIGINAL",Tajawal,sans-serif;animation-delay:1.75s}
+#intro em{font:700 1rem Tajawal,'IBM Plex Sans Arabic',sans-serif;color:#d8bd8a;margin-top:16px;padding-top:12px;border-top:1px solid #B99B6580;min-width:150px;animation-delay:1.95s}
+@keyframes iDraw{to{stroke-dashoffset:0}}@keyframes iPulse{to{stroke-dashoffset:-1000}}@keyframes iFade{to{opacity:.75}}@keyframes iLogo{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}@keyframes iUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){#intro *{animation-duration:.01s!important;animation-delay:0s!important}#intro .pu{display:none}}
+</style></head><body><script>try{if(/[?&]admin=1/.test(location.search)&&!sessionStorage.getItem('dqi'))document.documentElement.classList.add('intro')}catch(e){}</script><template id="shell"><header>
  <div class="wrap">
   <div class="top">
    <a href="#home" class="logo" id="logo" aria-label="الرئيسية">الشعار الرسمي</a>
@@ -186,7 +210,8 @@ img{max-width:100%}
 const HEAD="<meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\"><title>فرع توزيع كهرباء ذي قار – وزارة الكهرباء العراقية</title><meta name=\"description\" content=\"الموقع الرسمي لفرع توزيع كهرباء ذي قار – الخدمات الإلكترونية، الأخبار، المشاريع، وسبل التواصل.\"><meta property=\"og:title\" content=\"فرع توزيع كهرباء ذي قار\"><meta property=\"og:description\" content=\"خدمات كهربائية.. نحو مستقبل أكثر استدامة\"><meta property=\"og:locale\" content=\"ar_IQ\"><link rel=\"preconnect\" href=\"https://fonts.googleapis.com\"><link href=\"https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Tajawal:wght@500;700;800&display=swap\" rel=\"stylesheet\">";
 const D=JSON.parse(document.getElementById('state').textContent);
 try{const x=new XMLHttpRequest();x.open('GET','data.json?v='+(location.hash==='#admin'?Date.now():Math.floor(Date.now()/60000)),false);x.send();if(x.status===200)Object.assign(D,JSON.parse(x.responseText))}catch(e){}
-[...D.news,...D.projects].forEach(x=>{if(!x.imgs)x.imgs=x.img?[x.img]:[];delete x.img});
+const VER='v14';
+const normD=o=>{[...(o.news||[]),...(o.projects||[])].forEach(x=>{if(!x.imgs)x.imgs=x.img?[x.img]:[];delete x.img});return o};normD(D);
 const cv=x=>(x.imgs&&x.imgs[0])||'';
 const SV=()=>D.services.filter(s=>s.pub!==false);
 const NW=()=>D.news.filter(n=>n.pub!==false),PJ=()=>D.projects.filter(p=>p.pub!==false);
@@ -195,10 +220,18 @@ const ic=n=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="${P[
 const $=s=>document.querySelector(s);
 const ext=u=>`href="${u}" target="_blank" rel="noopener noreferrer"`;
 
+// ---- intro (عند فتح تطبيق الإدارة فقط، مرة لكل فتح)
+const introDone=(()=>{const H=document.documentElement;if(!H.classList.contains('intro'))return Promise.resolve();
+ try{sessionStorage.setItem('dqi','1')}catch(e){}
+ const W='M-10 96Q12 112 28 104Q40 176 58 204L66 170H102L109 138H138L144 110H216L222 138H251L258 170H294L302 204Q320 176 332 104Q348 112 370 96',o=document.createElement('div');o.id='intro';
+ o.innerHTML=`<div class="il">${D.logo?`<img src="${D.logo}" alt="شعار وزارة الكهرباء العراقية">`:''}</div><svg viewBox="0 88 360 122" aria-hidden="true"><path class="zf" d="M58 204L66 170H102L109 138H138L144 110H216L222 138H251L258 170H294L302 204Z"/><path class="st2" d="M168 110L158 204M192 110L202 204M167 124H193M165 140H195M163 156H197M162 172H198M160 188H200M28 104L18 204M28 104L38 204M19 124H37M21 150L35 176M35 150L21 176M332 104L322 204M332 104L342 204M323 124H341M325 150L339 176M339 150L325 176M0 204H360"/><path class="w" pathLength="1000" d="${W}"/><path class="pu" pathLength="1000" d="${W}"/></svg><b>الشركة العامة لتوزيع كهرباء الجنوب</b><span>فرع توزيع كهرباء ذي قار</span><em>إدارة الموقع</em>`;
+ document.body.append(o);
+ return new Promise(res=>{let d=0;const end=()=>{if(d++)return;H.classList.remove('intro');o.classList.add('out');res();setTimeout(()=>o.remove(),500)};o.onclick=end;setTimeout(end,matchMedia('(prefers-reduced-motion:reduce)').matches?1200:3300)})})();
+
 // ---- shell
 $('#tar').href=D.tariff;$('#fb').href=D.fb;$('#yt').href=D.yt;
 if(D.logo)$('#logo').innerHTML=`<img src="${D.logo}" alt="شعار وزارة الكهرباء العراقية">`;
-Object.assign(P,{phone2:'M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zM12 18h.01',sun:'M12 12m-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4',msg:'M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z',building:'M3 21h18M5 21V7l7-4 7 4v14M9 9h.01M9 13h.01M9 17h.01M15 9h.01M15 13h.01M15 17h.01',monitor:'M2 4h20v12H2zM8 20h8M12 16v4',chart:'M3 3v18h18M7 14l4-4 4 4 5-6',news:'M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2M18 14h-8M15 18h-5M10 6h8v4h-8z'});
+Object.assign(P,{finger:'M12 10a2 2 0 0 0-2 2c0 3-.5 5.500-1.500 7.500M14 13c0 3-.3 5.500-1 8M17.300 21c.5-2.500.7-5 .7-9a6 6 0 0 0-9-5.200M6 12c0 2.500-.3 4.500-1 6M2.500 8.500A10 10 0 0 1 21.800 13c0 1.500 0 3-.3 4.500M6.500 9.500A6 6 0 0 1 7.500 8',phone2:'M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zM12 18h.01',sun:'M12 12m-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4',msg:'M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z',building:'M3 21h18M5 21V7l7-4 7 4v14M9 9h.01M9 13h.01M9 17h.01M15 9h.01M15 13h.01M15 17h.01',monitor:'M2 4h20v12H2zM8 20h8M12 16v4',chart:'M3 3v18h18M7 14l4-4 4 4 5-6',news:'M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2M18 14h-8M15 18h-5M10 6h8v4h-8z'});
 const NI={home:'home',about:'users',services:'monitor',categories:'users',digital:'chart',news:'news',projects:'factory',contact:'phone'};
 $('#nav').innerHTML=D.pages.map(([k,t])=>`<a href="#${k}" data-k="${k}">${ic(NI[k])}${t}</a>`).join('');
 $('#bg').onclick=e=>{const o=$('#nav').classList.toggle('open');e.currentTarget.setAttribute('aria-expanded',o)};
@@ -211,7 +244,7 @@ $('#ft').innerHTML=`<div class="wrap"><div class="fbar"><div class="loc">${ic('p
  <div><h3>روابط سريعة</h3><ul>${D.pages.map(([k,t])=>`<li><a href="#${k}">${t}</a></li>`).join('')}<li><a ${ext(D.tariff)}>دليل تعرفة وأجور الكهرباء</a></li></ul></div>
  <div><h3>الخدمات الإلكترونية</h3><ul>${SV().map(s=>`<li><a ${ext(s.u)}>${s.t}</a></li>`).join('')}</ul></div>
  <div><h3>تواصل معنا</h3><ul><li>شكاوى المواطنين: <a href="tel:${D.complaints}">${D.complaints}</a></li><li>الدوام الرسمي: الأحد – الخميس، 8:00 ص – 2:45 م</li><li>فرق الطوارئ والصيانة: على مدار الساعة طوال أيام الأسبوع</li><li><a ${ext(D.map)}>موقع الفرع على الخريطة</a></li></ul></div>
- </div><div class="copy">جميع الحقوق محفوظة لفرع توزيع كهرباء ذي قار - وزارة الكهرباء العراقية<small style="display:block;opacity:.4;margin-top:4px">v12</small></div></div>`;
+ </div><div class="copy">جميع الحقوق محفوظة لفرع توزيع كهرباء ذي قار - وزارة الكهرباء العراقية</div></div>`;
 
 // ---- components
 const svcCards=()=>`<div class="grid">${SV().map(s=>`<a class="card svc" ${ext(s.u)}><div class="ico">${ic(s.i)}</div><h3>${s.t}</h3><p>${s.d}</p><span class="btn">فتح الخدمة ${ic('ext')}</span></a>`).join('')}</div>`;
@@ -296,26 +329,64 @@ const impK=raw=>crypto.subtle.importKey('raw',raw,'AES-GCM',true,['encrypt','dec
 async function wrapFor(pw,rawK){const salt=crypto.getRandomValues(new Uint8Array(16));return{salt:b2a(salt),w:await aesE(await pk(pw,salt),rawK)}}
 const API=p=>'https://api.github.com/repos/'+ADM.repo+'/contents/'+p;
 const HD=a=>({Authorization:'Bearer '+ADM.tok,Accept:a||'application/vnd.github+json'});
-async function ghGet(p){const r=await fetch(API(p),{headers:HD('application/vnd.github.object+json')});if(r.status===404)return null;if(!r.ok)throw new Error('GitHub '+r.status);return r.json()}
-async function ghRaw(p){const r=await fetch(API(p),{headers:HD('application/vnd.github.raw+json')});return r.ok?r.text():null}
+async function ghGet(p){const r=await fetch(API(p),{headers:HD(),cache:'no-store'});if(r.status===404)return null;if(!r.ok)throw new Error('GitHub '+r.status);return r.json()}
+const b64j=c=>JSON.parse(td.decode(a2b(c.replace(/\s/g,''))));
+// يقرأ المحتوى ورقم النسخة من نفس الرد (الملفات الأكبر من 1MB تُقرأ من blobs)
+async function ghJson(p){const g=await ghGet(p);if(!g)return null;let c=g.content;if(!c||g.encoding!=='base64'){const r=await fetch('https://api.github.com/repos/'+ADM.repo+'/git/blobs/'+g.sha,{headers:HD(),cache:'no-store'});if(!r.ok)throw new Error('GitHub '+r.status);c=(await r.json()).content}return{sha:g.sha,j:b64j(c)}}
+// يصلح users.json إذا انحفظ داخله رد GitHub بدل الحسابات
+const fixU=U=>{if(U&&!Array.isArray(U.users)&&U.content){const c=b64j(U.content);if(U.tok)c.tok=U.tok;U=fixU(c)}if(!U||!Array.isArray(U.users)||!U.users.length)throw new Error('ملف الحسابات غير صالح');return U};
 async function ghPut(p,c,sha,msg){const r=await fetch(API(p),{method:'PUT',headers:{...HD(),'Content-Type':'application/json'},body:JSON.stringify(sha?{message:msg,content:c,sha}:{message:msg,content:c})});if(!r.ok)throw new Error(r.status===409||r.status===422?'تغيّرت البيانات من جهة أخرى، أعد تحميل الصفحة ('+r.status+')':'GitHub '+r.status);return r.json()}
-async function loadUsers(){try{const r=await fetch('users.json?v='+Date.now(),{cache:'no-store'});if(r.ok)return await r.json()}catch(e){}return null}
+async function loadUsers(){let r;try{r=await fetch('users.json?v='+Date.now(),{cache:'no-store'})}catch(e){throw new Error('تعذر الاتصال، تأكد من الإنترنت ثم أعد تحميل الصفحة')}if(r.status===404)return null;if(!r.ok)throw new Error('تعذر تحميل ملف الحسابات ('+r.status+')');return fixU(await r.json())}
 function repoGuess(){const h=location.hostname;if(/\.github\.io$/i.test(h)){const o=h.split('.')[0],sg=location.pathname.split('/')[1];return o+'/'+(sg&&!/\./.test(sg)?sg:o+'.github.io')}return ''}
-async function checkTok(repo,tok){const r=await fetch('https://api.github.com/repos/'+repo,{headers:{Authorization:'Bearer '+tok,Accept:'application/vnd.github+json'}});if(!r.ok)throw new Error('المفتاح أو اسم المستودع غير صحيح');if(!(await r.json()).permissions?.push)throw new Error('المفتاح لا يملك صلاحية الكتابة')}
+const NETERR='تعذر الاتصال بـGitHub، تأكد من الإنترنت وحاول مرة ثانية';
+async function checkTok(repo,tok){let r;try{r=await fetch('https://api.github.com/repos/'+repo,{headers:{Authorization:'Bearer '+tok,Accept:'application/vnd.github+json'},cache:'no-store'})}catch(e){throw Object.assign(new Error(NETERR),{net:1})}if(r.status>=500||r.status===429)throw Object.assign(new Error(NETERR),{net:1});if(!r.ok)throw new Error('المفتاح أو اسم المستودع غير صحيح');if(!(await r.json()).permissions?.push)throw new Error('المفتاح لا يملك صلاحية الكتابة');
+ const x=Date.parse((r.headers.get('github-authentication-token-expiration')||'').replace(' UTC','Z').replace(' ','T'));ADM.exp=x?Math.floor((x-Date.now())/864e5):null}
 async function doSetup(repo,tok,u,pw){await checkTok(repo,tok);if(u.trim().length<3)throw new Error('اسم المستخدم قصير');if(pw.length<8)throw new Error('كلمة المرور 8 أحرف على الأقل');
  const K=crypto.getRandomValues(new Uint8Array(32)).buffer,w=await wrapFor(pw,K);ADM.repo=repo;ADM.tok=tok;ADM.K=K;
  const U={v:1,tok:await aesE(await impK(K),te.encode(tok)),users:[{u:u.trim(),role:'admin',perms:[],salt:w.salt,w:w.w}]};
  await ghPut('users.json',b64t(JSON.stringify(U)),null,'إنشاء حساب المدير');ADM.users=U;ADM.u=U.users[0];ADM.tokOk=true}
-async function doLogin(repo,u,pw){const U=await loadUsers();if(!U)throw new Error('لم يتم إعداد الحسابات بعد');const bad=new Error('اسم المستخدم أو كلمة المرور غير صحيحة'),f=U.users.find(x=>x.u.toLowerCase()===u.trim().toLowerCase());if(!f)throw bad;
- let raw;try{raw=await aesD(await pk(pw,a2b(f.salt)),f.w)}catch(e){throw bad}
- let tok='';try{tok=td.decode(await aesD(await impK(raw),U.tok))}catch(e){}
- ADM.repo=repo;ADM.K=raw;ADM.tok=tok;ADM.users=U;ADM.u=f;ADM.tokOk=false;try{await checkTok(repo,tok);ADM.tokOk=true}catch(e){}}
-async function mutUsers(fn){const g=await ghGet('users.json'),cur=JSON.parse(await ghRaw('users.json'));await fn(cur);await ghPut('users.json',b64t(JSON.stringify(cur)),g.sha,'تحديث الحسابات');ADM.users=cur}
+// نسخة الموقع من users.json تتأخر دقيقة بعد أي تغيير، فنقرأ النسخة المباشرة من GitHub عند الحاجة
+async function apiUsers(repo){try{const r=await fetch('https://api.github.com/repos/'+repo+'/contents/users.json',{headers:{Accept:'application/vnd.github+json'},cache:'no-store'});return r.ok?fixU(b64j((await r.json()).content)):null}catch(e){return null}}
+const findU=(U,u)=>U.users.find(x=>x.u.toLowerCase()===u.trim().toLowerCase());
+async function enter(repo,raw,name,U){const k=await impK(raw);let ok=false,tok='';
+ for(const get of[()=>U,()=>apiUsers(repo)]){const L=await get();if(!L)continue;U=L;try{tok=td.decode(await aesD(k,L.tok))}catch(e){tok='';continue}try{await checkTok(repo,tok);ok=true;break}catch(e){if(e.net)throw e}}
+ ADM.repo=repo;ADM.tok=tok;if(ok){const g=await ghJson('users.json');if(g)U=fixU(g.j)}
+ const f=findU(U,name);if(!f)throw Object.assign(new Error('هذا الحساب لم يعد موجوداً، ادخل باسم المستخدم وكلمة المرور'),{gone:1});
+ if(ok)await freshData();ADM.K=raw;ADM.users=U;ADM.u=f;ADM.tokOk=ok}
+async function doLogin(repo,u,pw){let U=await loadUsers(),raw=null,f;if(!U)throw new Error('لم يتم إعداد الحسابات بعد');
+ const tryU=async L=>{f=findU(L,u);if(!f)return null;try{return await aesD(await pk(pw,a2b(f.salt)),f.w)}catch(e){return null}};
+ raw=await tryU(U);if(!raw){const L=await apiUsers(repo);if(L){U=L;raw=await tryU(L)}}
+ if(!raw)throw new Error('اسم المستخدم أو كلمة المرور غير صحيحة');await enter(repo,raw,f.u,U)}
+// الجلسة: تبقى عند تحديث الصفحة وتنتهي عند إغلاق التطبيق أو بعد 12 ساعة
+const jget=(st,k)=>{try{return JSON.parse(st.getItem(k))}catch(e){return null}},jset=(st,k,v)=>{try{v===null?st.removeItem(k):st.setItem(k,JSON.stringify(v))}catch(e){}};
+function saveSess(){const o=jget(sessionStorage,'dqs'),b=jget(localStorage,'dqb');if(o&&b&&b.u===o.u&&o.u!==ADM.u.u)jset(localStorage,'dqb',{...b,u:ADM.u.u});jset(sessionStorage,'dqs',{u:ADM.u.u,k:b2a(ADM.K),r:ADM.repo,t:o?o.t:Date.now(),tab:ADM.tab})}
+async function resume(){const o=jget(sessionStorage,'dqs');if(!o)return false;if(Date.now()-o.t>432e5){jset(sessionStorage,'dqs',null);return false}
+ const U=await loadUsers();if(!U)return false;try{await enter(o.r,a2b(o.k).buffer,o.u,U);ADM.tab=o.tab||'news';return true}catch(e){if(e.gone){jset(sessionStorage,'dqs',null);return false}throw e}}
+// البصمة: المفتاح يُشفَّر بسر لا يخرج إلا ببصمة صاحب الجهاز (WebAuthn PRF)، وإذا الجهاز لا يدعمه فبمفتاح محفوظ داخل الجهاز بعد التحقق من البصمة
+const rnd=n=>crypto.getRandomValues(new Uint8Array(n));
+const bioCan=async()=>{try{return !!window.PublicKeyCredential&&await PublicKeyCredential.isUserVerifyingPlatformAuthenticatorAvailable()}catch(e){return false}};
+const idb=(m,fn)=>new Promise((ok,no)=>{const q=indexedDB.open('dq',1);q.onupgradeneeded=()=>q.result.createObjectStore('k');q.onerror=()=>no(q.error);q.onsuccess=()=>{const t=q.result.transaction('k',m),x=fn(t.objectStore('k'));t.oncomplete=()=>{q.result.close();ok(x.result)};t.onerror=()=>no(t.error)}});
+async function bioAsk(id,salt){const c=await navigator.credentials.get({publicKey:{challenge:rnd(32),rpId:location.hostname,allowCredentials:[{type:'public-key',id:a2b(id),transports:['internal']}],userVerification:'required',timeout:60000,extensions:{prf:{eval:{first:a2b(salt)}}}}});
+ if(!(new Uint8Array(c.response.authenticatorData)[32]&4))throw new Error('لم يتم التحقق من البصمة');return c.getClientExtensionResults().prf?.results?.first||null}
+async function bioOn(){const salt=b2a(rnd(32)),c=await navigator.credentials.create({publicKey:{rp:{name:'إدارة موقع كهرباء ذي قار',id:location.hostname},user:{id:rnd(16),name:ADM.u.u,displayName:ADM.u.u},challenge:rnd(32),pubKeyCredParams:[{type:'public-key',alg:-7},{type:'public-key',alg:-257}],authenticatorSelection:{authenticatorAttachment:'platform',userVerification:'required',residentKey:'preferred'},timeout:60000,extensions:{prf:{eval:{first:a2b(salt)}}}}});
+ const id=b2a(c.rawId),x=c.getClientExtensionResults().prf;let sec=x?.results?.first,m='prf',k;if(!sec&&x?.enabled)sec=await bioAsk(id,salt);
+ if(sec)k=await impK(sec);else{m='dev';k=await crypto.subtle.generateKey({name:'AES-GCM',length:256},false,['encrypt','decrypt']);await idb('readwrite',s=>s.put(k,'bio'))}
+ jset(localStorage,'dqb',{u:ADM.u.u,r:ADM.repo,id,salt,m,w:await aesE(k,ADM.K)})}
+async function bioIn(){const b=jget(localStorage,'dqb'),sec=await bioAsk(b.id,b.salt),k=b.m==='prf'?await impK(sec):await idb('readonly',s=>s.get('bio')),raw=await aesD(k,b.w),U=await loadUsers();if(!U)throw new Error('لم يتم إعداد الحسابات بعد');
+ try{await enter(b.r,raw,b.u,U)}catch(e){if(e.gone)jset(localStorage,'dqb',null);throw e}}
+const bioErr=e=>e.name==='NotAllowedError'?'لم تكتمل البصمة، حاول مرة ثانية':e.message||'تعذر استخدام البصمة على هذا الجهاز';
+async function mutUsers(fn){const g=await ghJson('users.json');if(!g)throw new Error('ملف الحسابات غير موجود');const cur=fixU(g.j);await fn(cur);await ghPut('users.json',b64t(JSON.stringify(cur)),g.sha,'تحديث الحسابات');ADM.users=cur}
 const pwOk=p=>{if(p.length<8)throw new Error('كلمة المرور 8 أحرف على الأقل')};
-async function saveData(){let n=0;for(const k of['news','projects'])for(const it of D[k])for(let j=0;j<(it.imgs||[]).length;j++){const u=it.imgs[j];if(u.startsWith('data:')){const nm='img/'+Date.now().toString(36)+(n++)+'.jpg';await ghPut(nm,u.split(',')[1],null,'إضافة صورة');it.imgs[j]=nm}}
- const g=await ghGet('data.json');let cur={};if(g){try{cur=JSON.parse(await ghRaw('data.json'))}catch(e){}}
- const adm=ADM.u.role==='admin',allow=Object.keys(SECT).filter(k=>adm||(ADM.u.perms||[]).includes(k)),keys=g?allow.flatMap(k=>SECT[k]):Object.values(SECT).flat();
- keys.forEach(k=>cur[k]=D[k]);await ghPut('data.json',b64t(JSON.stringify(cur,null,1)),g&&g.sha,'تحديث المحتوى ('+ADM.u.u+')')}
+// BASE = آخر نسخة محفوظة معروفة، حتى يُحفظ ما تغيّر فقط ولا يُكتب فوق شغل موظف آخر
+const BASE={},ALLK=Object.values(SECT).flat(),same=(a,b)=>JSON.stringify(a)===JSON.stringify(b),snap=ks=>ks.forEach(k=>{BASE[k]=JSON.parse(JSON.stringify(D[k]))});snap(ALLK);
+async function freshData(){const g=await ghJson('data.json');if(g){normD(g.j);ALLK.forEach(k=>{if(g.j[k]!==undefined)D[k]=g.j[k]});snap(ALLK)}}
+const dirty=()=>!!ADM.u&&ALLK.some(k=>!same(D[k],BASE[k]));
+addEventListener('beforeunload',e=>{if(dirty()){e.preventDefault();e.returnValue=''}});
+async function saveData(){const g=await ghJson('data.json'),cur=g?normD(g.j):{},adm=ADM.u.role==='admin',allow=Object.keys(SECT).filter(k=>adm||(ADM.u.perms||[]).includes(k));
+ const keys=g?allow.flatMap(k=>SECT[k]).filter(k=>cur[k]===undefined||!same(D[k],BASE[k])):ALLK;if(!keys.length)return false;
+ if(keys.some(k=>cur[k]!==undefined&&!same(cur[k],BASE[k])))throw new Error('شخص آخر عدّل نفس القسم بعد ما فتحته. انسخ نصك، ثم سجّل خروج وادخل من جديد وأضفه.');
+ let n=0;for(const k of['news','projects'])if(keys.includes(k))for(const it of D[k])for(let j=0;j<(it.imgs||[]).length;j++){const u=it.imgs[j];if(u.startsWith('data:')){const nm='img/'+Date.now().toString(36)+(n++)+'.jpg';await ghPut(nm,u.split(',')[1],null,'إضافة صورة');it.imgs[j]=nm}}
+ keys.forEach(k=>cur[k]=D[k]);const out=JSON.stringify(cur,null,1);await ghPut('data.json',b64t(out),g&&g.sha,'تحديث المحتوى ('+ADM.u.u+')');const sv=JSON.parse(out);keys.forEach(k=>BASE[k]=sv[k]);return true}
 const ta=(p,l,v,rows,cls)=>`<label class="fl">${l}<textarea data-p="${p}" rows="${rows}" class="${cls||''}">${esc(v)}</textarea></label>`;
 const gallery=(k,i,it)=>`<div class="fl">الصور (الأولى هي الغلاف)<div class="th2">${(it.imgs||[]).map((u,j)=>`<div><img src="${u}" alt=""><button class="ib" data-a="rm" data-k="${k}" data-i="${i}" data-j="${j}" aria-label="حذف الصورة">×</button>${j?`<button class="ib" data-a="cov" data-k="${k}" data-i="${i}" data-j="${j}" aria-label="جعلها الغلاف" style="top:34px">★</button>`:''}</div>`).join('')}</div><button class="btn g" data-a="img" data-k="${k}" data-i="${i}">إضافة صور</button></div>`;
 function rowsHtml(k){const arr=D[k],q=ADM.q.trim(),idx=arr.map((_,i)=>i).filter(i=>!q||String(arr[i].t||'').includes(q)),per=15,pages=Math.max(1,Math.ceil(idx.length/per));ADM.pg=Math.min(ADM.pg,pages-1);
@@ -327,10 +398,13 @@ function editView(k,i){const it=D[k][i];if(!it){ADM.ed=null;return listView(k)}c
  return `<div class="card"><button class="btn g" data-a="back">→ رجوع للقائمة</button>${fld(P('t'),'العنوان',it.t)}${nw?fld(P('date'),'التاريخ',it.date)+ta(P('d'),'وصف مختصر (يظهر بالقوائم)',it.d,3):''}${gallery(k,i,it)}${nw?ta(P('body'),'نص الخبر (افصل الفقرات بسطر فارغ)',[].concat(it.body||[]).join('\n\n'),22,'bodyta'):ta(P('d'),'وصف المشروع',it.d,16,'bodyta')+fld(P('loc'),'الموقع',it.loc)+fld(P('date'),'تاريخ التنفيذ',it.date)+fld(P('st'),'الحالة',it.st)}<label class="fl"><input type="checkbox" data-c="${P('pub')}" ${it.pub!==false?'checked':''} style="display:inline;width:auto"> منشور (إلغاء التأشير = مسودة)</label></div>`}
 const permBoxes=(pre,sel)=>`<div class="perms">${Object.entries(TABN).map(([k,t])=>`<label><input type="checkbox" data-uf="${pre}${k}"${(sel||[]).includes(k)?' checked':''}> ${t}</label>`).join('')}</div>`;
 const roleSel=r=>`<select data-uf="role"><option value="admin"${r==='admin'?' selected':''}>مدير</option><option value="editor"${r!=='admin'?' selected':''}>موظف</option></select>`;
-function usersView(){return `<div class="card"><h3>الحسابات</h3>${ADM.users.users.map((x,i)=>`<div class="card ad" data-ui="${i}"><label class="fl">اسم المستخدم<input data-uf="u" value="${esc(x.u)}" dir="ltr"></label><label class="fl">كلمة مرور جديدة (اتركها فارغة بدون تغيير)<input data-uf="pw" type="password" dir="ltr"></label><label class="fl">الدور ${roleSel(x.role)}</label><div class="fl">الصلاحيات (للموظف)${permBoxes('p_',x.perms)}</div><button class="btn" data-a="usave" data-i="${i}">حفظ</button> ${x.u===ADM.u.u?'':`<button class="btn g" data-a="udel" data-i="${i}">حذف</button>`}</div>`).join('')}</div>
- <div class="card" data-ui="new"><h3>إضافة موظف</h3><label class="fl">اسم المستخدم<input data-uf="u" dir="ltr"></label><label class="fl">كلمة المرور (8 أحرف فأكثر)<input data-uf="pw" type="password" dir="ltr"></label><label class="fl">الدور ${roleSel('editor')}</label><div class="fl">الصلاحيات${permBoxes('p_',['news'])}</div><button class="btn" data-a="uadd">إضافة</button></div>
- <div class="card"><h3>تجديد مفتاح GitHub</h3><p class="sub">عند انتهاء المفتاح الحالي، الصق مفتاحاً جديداً هنا ليعمل لكل الحسابات بدون تغيير كلمات المرور.</p><label class="fl">المفتاح الجديد<input id="ntok" type="password" dir="ltr"></label><button class="btn" data-a="tokrenew">تجديد المفتاح</button></div>`}
-const meView=()=>`<div class="card" data-ui="me"><h3>حسابي</h3><label class="fl">اسم المستخدم<input data-uf="u" value="${esc(ADM.u.u)}" dir="ltr"></label><label class="fl">كلمة مرور جديدة (اتركها فارغة بدون تغيير)<input data-uf="pw" type="password" dir="ltr"></label><button class="btn" data-a="mesave">حفظ</button></div>`;
+const tokView=()=>`<div class="card" style="border-color:#c33;margin-top:10px"><h3>${ADM.tokOk?'اتصال GitHub ينتهي خلال '+ADM.exp+' يوم':'اتصال GitHub متوقف'}</h3>${ADM.u.role==='admin'?`<p class="sub" style="margin:0">${ADM.tokOk?'':'لا يمكن الحفظ حالياً. '}الصق مفتاحاً جديداً مرة واحدة ليعمل لكل الحسابات. اختر «No expiration» عند إنشائه حتى لا يتكرر هذا.</p><label class="fl">المفتاح الجديد<input id="ntok" type="password" autocomplete="off" dir="ltr"></label><button class="btn" data-a="tokrenew">حفظ المفتاح</button>`:'<p>اطلب من المدير تجديد الاتصال.</p>'}</div>`;
+const bioCard=()=>`<div class="card bio">${ic('finger')}<div><b>الدخول بالبصمة</b><br><small>ادخل للوحة من هذا الجهاز ببصمتك بدل كلمة المرور.</small></div><button class="btn" data-a="bioon">تفعيل</button><button class="btn g" data-a="biolater">لاحقاً</button></div>`;
+function usersView(){return `<div class="card"><h3>الحسابات</h3>${ADM.users.users.map((x,i)=>`<div class="card ad" data-ui="${i}"><label class="fl">اسم المستخدم<input data-uf="u" value="${esc(x.u)}" dir="ltr"></label><label class="fl">كلمة مرور جديدة (اتركها فارغة بدون تغيير)<input data-uf="pw" type="password" autocomplete="new-password" dir="ltr"></label><label class="fl">الدور ${roleSel(x.role)}</label><div class="fl">الصلاحيات (للموظف)${permBoxes('p_',x.perms)}</div><button class="btn" data-a="usave" data-i="${i}">حفظ</button> ${x.u===ADM.u.u?'':`<button class="btn g" data-a="udel" data-i="${i}">حذف</button>`}</div>`).join('')}</div>
+ <div class="card" data-ui="new"><h3>إضافة موظف</h3><label class="fl">اسم المستخدم<input data-uf="u" dir="ltr"></label><label class="fl">كلمة المرور (8 أحرف فأكثر)<input data-uf="pw" type="password" autocomplete="new-password" dir="ltr"></label><label class="fl">الدور ${roleSel('editor')}</label><div class="fl">الصلاحيات${permBoxes('p_',['news'])}</div><button class="btn" data-a="uadd">إضافة</button></div>`}
+
+const meView=()=>`<div class="card" data-ui="me"><h3>حسابي</h3><label class="fl">اسم المستخدم<input data-uf="u" value="${esc(ADM.u.u)}" dir="ltr"></label><label class="fl">كلمة مرور جديدة (اتركها فارغة بدون تغيير)<input data-uf="pw" type="password" autocomplete="new-password" dir="ltr"></label><button class="btn" data-a="mesave">حفظ</button></div>${ADM.bio?`<div class="card" style="margin-top:12px"><h3>الدخول بالبصمة</h3><p class="sub" style="margin:4px 0 10px">${bioMine()?'مفعّل على هذا الجهاز.':'غير مفعّل على هذا الجهاز.'}</p>${bioMine()?'<button class="btn g" data-a="biooff">إيقاف</button>':'<button class="btn" data-a="bioon">تفعيل البصمة</button>'}</div>`:'<p class="sub">الدخول بالبصمة غير متاح على هذا الجهاز أو المتصفح.</p>'}`;
+const bioMine=()=>jget(localStorage,'dqb')?.u===ADM.u.u;
 function bodyHtml(){const t=ADM.tab;
  if(t==='news'||t==='projects')return ADM.ed==null?listView(t):editView(t,ADM.ed);
  if(t==='stats')return `<div class="card">${fld('stats.0.n','عدد المحطات الثانوية',D.stats[0].n)}${fld('stats.1.n','عدد المشتركين المسجلين',D.stats[1].n)}${fld('hours','ساعات التجهيز اليومي',D.hours,'num')}${D.digital.map((x,i)=>fld(`digital.${i}.v`,x.t+' (%)',x.v,'num')).join('')}</div>`;
@@ -340,7 +414,7 @@ function bodyHtml(){const t=ADM.tab;
  if(t==='users')return usersView();return meView()}
 function draw(){const y=scrollY,adm=ADM.u.role==='admin',tabs=Object.keys(TABN).filter(k=>adm||(ADM.u.perms||[]).includes(k)).map(k=>[k,TABN[k]]);if(adm)tabs.push(['users','المستخدمون']);tabs.push(['me','حسابي']);
  if(!tabs.some(x=>x[0]===ADM.tab))ADM.tab=tabs[0][0];const data=!['users','me'].includes(ADM.tab);
- $('#app').innerHTML=`<div class="wrap pg"><div class="adh"><h1 style="margin:0">لوحة التحكم</h1><span>${esc(ADM.u.u)} <button class="ib" style="display:inline-grid;width:auto;padding:0 12px;color:var(--txt);border-color:var(--bd)" data-a="logout">خروج</button></span></div>${ADM.tokOk?'':`<div class="card" style="border-color:#c33;margin-top:10px">مفتاح GitHub منتهي أو غير صالح. ${adm?'جدّده من تبويب المستخدمين.':'اطلب من المدير تجديده.'}</div>`}<div class="tabs">${tabs.map(([k,t])=>`<button class="btn ${k===ADM.tab?'':'g'}" data-a="tab" data-k="${k}">${t}</button>`).join('')}</div>${bodyHtml()}${data?`<div class="savebar"><button class="btn" data-a="save">حفظ ونشر</button><span id="msg"></span></div>`:'<div id="msg" class="sub"></div>'}</div>`;scrollTo(0,y);wire()}
+ $('#app').innerHTML=`<div class="wrap pg"><div class="adh"><h1 style="margin:0">لوحة التحكم <small style="font-size:12px;opacity:.5">${VER}</small></h1><span>${esc(ADM.u.u)} <button class="ib" style="display:inline-grid;width:auto;padding:0 12px;color:var(--txt);border-color:var(--bd)" data-a="logout">خروج</button></span></div>${!ADM.tokOk||(adm&&ADM.exp!=null&&ADM.exp<14)?tokView():''}${ADM.bio&&!bioMine()&&ADM.tab!=='me'&&!jget(localStorage,'dqbl')?bioCard():''}<div class="tabs">${tabs.map(([k,t])=>`<button class="btn ${k===ADM.tab?'':'g'}" data-a="tab" data-k="${k}">${t}</button>`).join('')}</div>${bodyHtml()}${data?`<div class="savebar"><button class="btn" data-a="save">حفظ ونشر</button><span id="msg"></span></div>`:'<div id="msg" class="toast" role="status"></div>'}</div>`;scrollTo(0,y);wire();saveSess()}
 const rd=(box,k)=>{const e=box.querySelector('[data-uf="'+k+'"]');return e?(e.type==='checkbox'?e.checked:e.value):''};
 function wire(){const app=$('#app');
  app.oninput=e=>{const t=e.target;if(t.id==='aq'){ADM.q=t.value;ADM.pg=0;drawList()}else if(t.dataset.p)setP(t.dataset.p,t.value,t.dataset.n)};
@@ -356,26 +430,32 @@ function wire(){const app=$('#app');
    else if(act==='img')pickImgs(arr=>{(D[k][n].imgs=D[k][n].imgs||[]).push(...arr);draw()});
    else if(act==='rm'){D[k][n].imgs.splice(+b.dataset.j,1);draw()}
    else if(act==='cov'){const a2=D[k][n].imgs,u=a2.splice(+b.dataset.j,1)[0];a2.unshift(u);draw()}
-   else if(act==='save'){b.disabled=true;msg(' جارٍ الحفظ…');await saveData();msg(' تم الحفظ ✓ يظهر للزوار خلال دقيقة تقريباً');b.disabled=false}
-   else if(act==='logout'){ADM.u=null;ADM.K=null;ADM.tok='';renderAdmin()}
+   else if(act==='save'){b.disabled=true;msg(' جارٍ الحفظ…');msg(await saveData()?' تم الحفظ ✓ يظهر للزوار خلال دقيقة تقريباً':' لا توجد تغييرات جديدة للحفظ');b.disabled=false}
+   else if(act==='logout'){if(dirty()&&!b.dataset.s){b.dataset.s=1;b.textContent='عندك تعديل غير محفوظ، خروج؟';return}ADM.u=null;ADM.K=null;ADM.tok='';ADM.ed=null;ADM.out=1;jset(sessionStorage,'dqs',null);renderAdmin()}
+   else if(act==='bioon'){b.disabled=true;try{await bioOn()}catch(er){throw new Error(bioErr(er))}ADM.tab='me';ADM.ed=null;draw();msg(' تم تفعيل البصمة على هذا الجهاز ✓')}
+   else if(act==='biooff'){jset(localStorage,'dqb',null);draw();msg(' تم إيقاف البصمة على هذا الجهاز')}
+   else if(act==='biolater'){jset(localStorage,'dqbl',1);draw();msg(' يمكنك تفعيلها لاحقاً من «حسابي»')}
    else if(act==='usave'){const box=b.closest('[data-ui]'),old=ADM.users.users[n].u,nu=rd(box,'u').trim(),pw=rd(box,'pw'),role=rd(box,'role'),perms=Object.keys(TABN).filter(x=>rd(box,'p_'+x));msg(' جارٍ الحفظ…');
     await mutUsers(async cur=>{const f=cur.users.find(x=>x.u===old);if(!f)throw new Error('الحساب غير موجود');if(nu.length<3)throw new Error('اسم المستخدم قصير');if(nu!==old&&cur.users.some(x=>x.u.toLowerCase()===nu.toLowerCase()))throw new Error('اسم المستخدم موجود');
      if(f.role==='admin'&&role!=='admin'&&cur.users.filter(x=>x.role==='admin').length<2)throw new Error('لازم يبقى مدير واحد على الأقل');f.u=nu;f.role=role;f.perms=perms;if(pw){pwOk(pw);const w=await wrapFor(pw,ADM.K);f.salt=w.salt;f.w=w.w}});
     if(old===ADM.u.u)ADM.u=ADM.users.users.find(x=>x.u===nu);draw();msg(' تم الحفظ ✓')}
    else if(act==='udel'){const old=ADM.users.users[n].u;if(!b.dataset.s){b.dataset.s=1;b.textContent='تأكيد؟';return}await mutUsers(async cur=>{cur.users=cur.users.filter(x=>x.u!==old);if(!cur.users.some(x=>x.role==='admin'))throw new Error('لازم يبقى مدير واحد على الأقل')});draw()}
-   else if(act==='uadd'){const box=b.closest('[data-ui]'),nu=rd(box,'u').trim(),pw=rd(box,'pw'),role=rd(box,'role'),perms=Object.keys(TABN).filter(x=>rd(box,'p_'+x));
-    await mutUsers(async cur=>{if(nu.length<3)throw new Error('اسم المستخدم قصير');pwOk(pw);if(cur.users.some(x=>x.u.toLowerCase()===nu.toLowerCase()))throw new Error('اسم المستخدم موجود');const w=await wrapFor(pw,ADM.K);cur.users.push({u:nu,role,perms,salt:w.salt,w:w.w})});draw();msg(' تمت الإضافة ✓')}
+   else if(act==='uadd'){const box=b.closest('[data-ui]'),nu=rd(box,'u').trim(),pw=rd(box,'pw'),role=rd(box,'role'),perms=Object.keys(TABN).filter(x=>rd(box,'p_'+x));if(role!=='admin'&&!perms.length)throw new Error('اختر صلاحية واحدة على الأقل للموظف');b.disabled=true;msg(' جارٍ إضافة الحساب…');
+    await mutUsers(async cur=>{if(nu.length<3)throw new Error('اسم المستخدم قصير');pwOk(pw);if(cur.users.some(x=>x.u.toLowerCase()===nu.toLowerCase()))throw new Error('اسم المستخدم موجود');const w=await wrapFor(pw,ADM.K);cur.users.push({u:nu,role,perms,salt:w.salt,w:w.w})});draw();msg(' تمت إضافة الحساب «'+nu+'» ✓ يمكنه الدخول الآن')}
    else if(act==='mesave'){const box=b.closest('[data-ui]'),old=ADM.u.u,nu=rd(box,'u').trim(),pw=rd(box,'pw');
     await mutUsers(async cur=>{const f=cur.users.find(x=>x.u===old);if(nu.length<3)throw new Error('اسم المستخدم قصير');if(nu!==old&&cur.users.some(x=>x.u.toLowerCase()===nu.toLowerCase()))throw new Error('اسم المستخدم موجود');f.u=nu;if(pw){pwOk(pw);const w=await wrapFor(pw,ADM.K);f.salt=w.salt;f.w=w.w}});
     ADM.u=ADM.users.users.find(x=>x.u===nu);draw();msg(' تم الحفظ ✓')}
-   else if(act==='tokrenew'){const nt=$('#ntok').value.trim(),old=ADM.tok;await checkTok(ADM.repo,nt);ADM.tok=nt;try{await mutUsers(async cur=>{cur.tok=await aesE(await impK(ADM.K),te.encode(nt))})}catch(er){ADM.tok=old;throw er}ADM.tokOk=true;draw();msg(' تم تجديد المفتاح ✓')}
+   else if(act==='tokrenew'){const nt=$('#ntok').value.trim(),old=ADM.tok;msg(' جارٍ التحقق…');await checkTok(ADM.repo,nt);ADM.tok=nt;try{await mutUsers(async cur=>{cur.tok=await aesE(await impK(ADM.K),te.encode(nt))})}catch(er){ADM.tok=old;throw er}if(!ADM.tokOk&&!dirty())await freshData();ADM.tokOk=true;draw();msg(' تم تجديد المفتاح ✓')}
   }catch(er){msg(' '+er.message);b.disabled=false}}}
 async function loginView(){const U=await loadUsers(),g=repoGuess(),rf=g?'':'<label class="fl">المستودع (اسم المستخدم/اسم المستودع)<input id="lr" dir="ltr" placeholder="username/repo"></label>',gr=()=>g||$('#lr').value.trim();
- $('#app').innerHTML=U?`<div class="wrap pg"><h1>لوحة التحكم</h1><div class="card" style="max-width:460px"><label class="fl">اسم المستخدم<input id="lu" autocomplete="username" dir="ltr"></label><label class="fl">كلمة المرور<input id="lp" type="password" autocomplete="current-password" dir="ltr"></label>${rf}<button class="btn" id="lb">دخول</button> <span id="lm"></span></div></div>`
+ const bio=U&&ADM.bio&&jget(localStorage,'dqb');
+ $('#app').innerHTML=U?`<div class="wrap pg"><h1>لوحة التحكم</h1><div class="card" style="max-width:460px">${bio?`<button class="biob" id="bb"><span>${ic('finger')}</span>الدخول بالبصمة (${esc(bio.u)})</button><div class="orr">أو بكلمة المرور</div>`:''}<label class="fl">اسم المستخدم<input id="lu" autocomplete="username" dir="ltr"></label><label class="fl">كلمة المرور<input id="lp" type="password" autocomplete="current-password" dir="ltr"></label>${rf}<button class="btn" id="lb">دخول</button> <span id="lm"></span></div></div>`
  :`<div class="wrap pg"><h1>إعداد لوحة التحكم (أول مرة)</h1><div class="card" style="max-width:460px"><p class="sub">أنشئ حساب المدير. مفتاح GitHub يُدخل مرة واحدة فقط ويُخزَّن مشفّراً، ولن تحتاجه بعد ذلك.</p>${rf?rf:`<label class="fl">المستودع<input id="lr" dir="ltr" value="${esc(g)}"></label>`}<label class="fl">مفتاح GitHub (Token)<input id="lt" type="password" dir="ltr"></label><label class="fl">اسم مستخدم المدير<input id="lu" dir="ltr"></label><label class="fl">كلمة المرور (8 أحرف فأكثر)<input id="lp" type="password" dir="ltr"></label><label class="fl">تأكيد كلمة المرور<input id="lp2" type="password" dir="ltr"></label><button class="btn" id="lb">إنشاء الحساب</button> <span id="lm"></span></div></div>`;
  const go=async()=>{const m=$('#lm');m.textContent=' جارٍ التحقق…';try{if(U)await doLogin(gr(),$('#lu').value,$('#lp').value);else{if($('#lp').value!==$('#lp2').value)throw new Error('كلمتا المرور غير متطابقتين');await doSetup($('#lr').value.trim(),$('#lt').value.trim(),$('#lu').value,$('#lp').value)}renderAdmin()}catch(e){m.textContent=' '+e.message}};
- $('#lb').onclick=go;$('#lp').onkeydown=e=>{if(e.key==='Enter')go()}}
-async function renderAdmin(){if(ADM.u&&ADM.K){draw();return}$('#app').innerHTML='<div class="wrap pg"><h1>لوحة التحكم</h1><p>جارٍ التحميل…</p></div>';await loginView()}
+ $('#lb').onclick=go;
+ if(bio){let busy=0;const bg=async auto=>{if(busy)return;busy=1;const m=$('#lm');try{m.textContent=auto?'':' بانتظار البصمة…';await bioIn();renderAdmin()}catch(e){if(document.contains(m))m.textContent=auto&&e.name==='NotAllowedError'?'':' '+bioErr(e)}busy=0};$('#bb').onclick=()=>bg(false);if(!ADM.out)introDone.then(()=>{if(location.hash==='#admin'&&!ADM.u)bg(true)})}
+ $('#lp').onkeydown=e=>{if(e.key==='Enter')go()}}
+async function renderAdmin(){if(ADM.u&&ADM.K){draw();return}$('#app').innerHTML='<div class="wrap pg"><h1>لوحة التحكم</h1><p>جارٍ التحميل…</p></div>';try{ADM.bio=await bioCan();if(await resume()){if(location.hash==='#admin')draw();return}await loginView()}catch(e){$('#app').innerHTML='<div class="wrap pg"><h1>لوحة التحكم</h1><p>'+esc(e.message)+'</p><button class="btn" onclick="renderAdmin()">إعادة المحاولة</button></div>'}}
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 window.addEventListener('error',e=>{const b=document.createElement('div');b.style.cssText='position:fixed;bottom:0;left:0;right:0;background:#b00;color:#fff;padding:8px;z-index:99;font-size:12px;direction:ltr';b.textContent='Error: '+e.message;document.body.append(b)});
 if(/[?&]admin=1/.test(location.search)&&!location.hash)location.hash='#admin';
